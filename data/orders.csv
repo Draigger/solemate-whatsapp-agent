@@ -1,0 +1,5 @@
+order_id,mobile,customer_name,product,size,tracking_number,courier,status,expected_in_days,delayed,payment_status,city
+SN1001,9000000001,Rohan,CloudStep Runner,8,DEMO555101,Demo Express,In transit,2,no,Paid,Pune
+SN1002,9000000002,Meera,Canvas Daily,6,DEMO555102,Demo Express,Delayed at hub,4,yes,Paid,Kochi
+SN1003,9000000003,Kabir,School Champ,3,DEMO555103,Demo Express,Delivered,-3,no,Paid,Jaipur
+SN1004,9000000001,Rohan,Breeze Sandal,8,,Not assigned,Packing,6,no,Paid,Pune

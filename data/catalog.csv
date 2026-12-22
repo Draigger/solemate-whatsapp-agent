@@ -1,0 +1,21 @@
+product_id,name,for_whom,category,sizes_in_stock,colors,price,sale_price,material,description
+P01,CloudStep Runner,men,running,7|8|9|10,Black|Blue,1999,1499,Breathable mesh,Soft cushioning and good grip for daily runs
+P02,TrailPeak Grip,men,running,8|9|11,Olive|Grey,2499,,Mesh with rubber toe,Deep tread for rough paths
+P03,EasyMile Walker,men,walking,6|7|8|9|10,Grey|Navy,1399,1199,Knit fabric,Light slip-on for long walks
+P04,Metro Street,men,casual,7|8|9,White|Tan,1799,,Faux leather,Clean everyday sneaker
+P05,Boardroom Derby,men,formal,7|8|9|10,Black|Brown,2299,1999,Faux leather,Office shoe with a padded insole
+P06,Court King,men,sports,,White|Red,2199,,Synthetic,Side support for court games
+P07,FeatherRun,women,running,4|5|6|7,Pink|Black,1899,1599,Breathable mesh,Very light with a springy sole
+P08,Stroll Soft,women,walking,4|5|6|8,Lavender|Grey,1299,,Knit fabric,Soft sole for all-day comfort
+P09,Canvas Daily,women,casual,5|6|7,White|Yellow,999,849,Cotton canvas,Simple lace-up for college and errands
+P10,Grace Pump,women,formal,4|5|6|7,Black|Beige,1699,,Faux leather,Low heel for office days
+P11,Glow Evening,women,party,5|6,Gold|Silver,1999,1799,Satin finish,Block heel for celebrations
+P12,FlexGym Lite,women,sports,5|7,Teal|Black,1749,,Mesh,Flat stable base for gym sessions
+P13,School Champ,boys,school,1|2|3|4|5,Black,899,,Faux leather,Hard-wearing with an easy strap
+P14,Little Sprint,boys,sports,1|2|4,Blue|Green,1099,949,Mesh,Light and durable for the playground
+P15,School Star,girls,school,1|2|3|4,Black,899,,Faux leather,Hard-wearing with an easy strap
+P16,Hop Along,girls,casual,1|3|4,Pink|White,949,799,Canvas,Bright slip-on for weekends
+P17,ComfortCare Men,men,senior,7|8|9|10,Brown|Black,1599,1399,Stretch knit,Wide fit with a soft non-slip sole
+P18,ComfortCare Women,women,senior,4|5|6|7,Grey|Maroon,1599,1399,Stretch knit,Wide fit with a soft non-slip sole
+P19,Breeze Sandal,men,sandals,7|8|9|10,Brown|Black,799,,EVA,Light open sandal for warm days
+P20,Shoreline Sandal,women,sandals,4|5|6|7,Tan|Blue,749,649,EVA,Light open sandal for warm days
